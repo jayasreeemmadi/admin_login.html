@@ -1,0 +1,111 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color:purple;
+
+}
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+   
+.container {
+    text-align: center;
+    padding: 30px;
+    background-color:purple;
+}
+
+header {
+    background-color:maroon;
+    color:white;
+    padding: 10px;
+    font-size: 0.6rem;
+    border-radius: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 20px;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color:coral;
+    background-color:orangered;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color:darkmagenta;
+}
+
+.content {
+    margin-top: 50px;
+}
+
+.welcome-banner h2 {
+    font-size: 0.5rem;
+    color:maroon;
+    margin-bottom: 20px;
+}
+
+.login-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+
+}
+
+button {
+    padding: 15px 20px;
+    font-size: 0.5rem;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+}
+
+.admin-btn {
+    background-color:maroon;
+    color: white;
+}
+
+.admin-btn:hover {
+    background-color:maroon;
+
+}
+
+.organizer-btn {
+    background-color:maroon;
+    color:white;
+}
+
+.organizer-btn:hover {
+    background-color:maroon;
+}
+
+.home-btn{
+    background-color:maroon;
+    color:white;
+}
+
+.home-btn:hover{
+    background-color:maroon;
+}
